@@ -15,6 +15,7 @@ A community prize pool on Arbitrum One. No company holds the money.</p>
   <a href="https://discord.gg/hR27BgxkPv">Discord</a> ·
   <a href="https://t.me/reinvote">Telegram</a> ·
   <a href="https://www.youtube.com/@Reinvote">YouTube</a>
+    · <a href="https://dev.to/reinvoteprotocol/how-we-built-a-prize-pool-on-arbitrum-that-nobody-can-rig-not-even-us-36gh">How we built it</a>
 </p>
 
 ---
